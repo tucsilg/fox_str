@@ -1,2 +1,2 @@
 # fox_str
-FoxPro style string manipulation 
+FoxPro style string manipulation in C++
