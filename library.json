@@ -1,0 +1,7 @@
+{
+  "name": "fox_str",
+  "version": "1.0.0",
+  "description": "Clipper/FoxPro style string functions for ESP32/Arduino",
+  "frameworks": "arduino",
+  "platforms": "*"
+}
