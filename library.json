@@ -1,7 +1,12 @@
 {
   "name": "fox_str",
-  "version": "1.0.0",
-  "description": "Clipper/FoxPro style string functions for ESP32/Arduino",
+  "version": "1.2.0",
+  "description": "Clipper/FoxPro style string functions for ESP32/ESP8266 Arduino",
   "frameworks": "arduino",
-  "platforms": "*"
+  "platforms": "*",
+  "headers": "fox_str.h",
+  "build": {
+    "srcDir": ".",
+    "srcFilter": "+<fox_str.h> -<tests/> -<examples/>"
+  }
 }
